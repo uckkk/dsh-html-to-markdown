@@ -8,3 +8,9 @@
 dsh plugin add dsh-html-to-markdown
 ```
 安装后在 profile 的 `package.json` 的 `dsh.profile.bundles` 中加入 `"dsh-html-to-markdown"`。
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-html-to-markdown
+```
